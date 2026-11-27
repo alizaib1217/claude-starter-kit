@@ -10,7 +10,6 @@ Many developers run Claude Code with no plugins and no rules, so they get generi
 - Public GitHub repo, separate from any work project.
 
 ## Non-goals
-- Personal rules: language lessons, step-by-step reply mode, weekly report, project memory.
 - An install script or plugin marketplace.
 
 ## Anti-goals
@@ -25,7 +24,7 @@ Many developers run Claude Code with no plugins and no rules, so they get generi
 ## Catalog
 - Core: superpowers, karpathy-guidelines, ponytail, claude-mem, context7, playwright, github, claude-hud, general writing rules.
 - Optional: caveman (warning: conflicts with the writing rules), ecc (large; GateGuard blocks commands), mattpocock-skills, frontend-design, code-review.
-- Left out: canva, supabase, greptile, huggingface, firecrawl (too niche), remember and claude-memory (overlap with claude-mem), and personal skills.
+- Left out: canva, supabase, greptile, huggingface, firecrawl (too niche), remember and claude-memory (overlap with claude-mem).
 
 ## Left to the builder
 - The exact install commands per item, checked against each source repo.
